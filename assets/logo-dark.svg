@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" role="img" aria-label="llms-dot-txt">
   <title>llms-dot-txt</title>
-  <path d="M15 4h25l14 14v38a4 4 0 0 1-4 4H15a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" fill="#fbbf24"/>
-  <path d="M40 4v10a4 4 0 0 0 4 4h10z" fill="#fef3c7"/>
-  <rect x="18" y="22" width="28" height="10" rx="5" fill="#2a1a05"/>
-  <circle cx="28" cy="27" r="2.2" fill="#fbbf24"/>
-  <circle cx="36" cy="27" r="2.2" fill="#fbbf24"/>
-  <rect x="18" y="36" width="3" height="7" rx="1.5" fill="#2a1a05"/>
-  <rect x="24" y="37" width="22" height="5" rx="2.5" fill="#2a1a05" opacity=".75"/>
-  <circle cx="20" cy="49.5" r="2" fill="#2a1a05"/>
-  <rect x="25" y="47.5" width="21" height="4" rx="2" fill="#2a1a05" opacity=".85"/>
+  <path d="M15 4h25l14 14v38a4 4 0 0 1-4 4H15a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" fill="#60a5fa"/>
+  <path d="M40 4v10a4 4 0 0 0 4 4h10z" fill="#dbeafe"/>
+  <rect x="18" y="22" width="28" height="10" rx="5" fill="#0b1730"/>
+  <circle cx="28" cy="27" r="2.2" fill="#60a5fa"/>
+  <circle cx="36" cy="27" r="2.2" fill="#60a5fa"/>
+  <rect x="18" y="36" width="3" height="7" rx="1.5" fill="#0b1730"/>
+  <rect x="24" y="37" width="22" height="5" rx="2.5" fill="#0b1730" opacity=".75"/>
+  <circle cx="20" cy="49.5" r="2" fill="#0b1730"/>
+  <rect x="25" y="47.5" width="21" height="4" rx="2" fill="#0b1730" opacity=".85"/>
 </svg>

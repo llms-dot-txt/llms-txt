@@ -1,31 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560">
-  <rect width="1200" height="560" rx="18" fill="#0d1117"/>
-  <rect width="1200" height="44" rx="18" fill="#161b22"/>
-  <rect y="26" width="1200" height="18" fill="#161b22"/>
-  <circle cx="28" cy="22" r="7" fill="#ff5f57"/>
-  <circle cx="52" cy="22" r="7" fill="#febc2e"/>
-  <circle cx="76" cy="22" r="7" fill="#28c840"/>
-  <text x="600" y="28" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#8b949e">llms-dot-txt</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0" r="0.8">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#020617" flood-opacity=".55"/>
+    </filter>
+    <clipPath id="win"><rect x="80" y="70" width="1240" height="680" rx="14"/></clipPath>
+  </defs>
 
-  <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" fill="#e6edf3" xml:space="preserve">
-    <text x="30" y="86"><tspan fill="#fbbf24">$</tspan> npx llms-dot-txt check llmstxt.org</text>
-    <text x="30" y="112" fill="#c9d1d9">https://llmstxt.org</text>
-    <text x="30" y="136">  <tspan fill="#3fb950">✔</tspan> llms.txt is valid: llms.txt, 1 section, 3 links</text>
-    <text x="30" y="160" fill="#8b949e">  – llms-full.txt not found</text>
+  <rect width="1400" height="820" fill="url(#bg)"/>
+  <rect width="1400" height="820" fill="url(#glow)"/>
 
-    <text x="30" y="206"><tspan fill="#fbbf24">$</tspan> npx llms-dot-txt check vercel.com</text>
-    <text x="30" y="232" fill="#c9d1d9">https://vercel.com</text>
-    <text x="30" y="256">  <tspan fill="#3fb950">✔</tspan> llms.txt is valid: Vercel, 11 sections, 99 links</text>
-    <text x="30" y="280">  <tspan fill="#d29922">⚠ line 51:</tspan> <tspan fill="#c9d1d9">Section "Build with AI" has 2 links with text between the link and ":".</tspan></text>
+  <!-- Terminal window -->
+  <g filter="url(#shadow)">
+    <rect x="80" y="70" width="1240" height="680" rx="14" fill="#0b1120"/>
+  </g>
+  <g clip-path="url(#win)">
+    <rect x="80" y="70" width="1240" height="46" fill="#111a2e"/>
+    <line x1="80" y1="116" x2="1320" y2="116" stroke="#1e293b"/>
+  </g>
+  <rect x="80.5" y="70.5" width="1239" height="679" rx="14" fill="none" stroke="#1e293b"/>
+  <circle cx="108" cy="93" r="7" fill="#ff5f57"/>
+  <circle cx="132" cy="93" r="7" fill="#febc2e"/>
+  <circle cx="156" cy="93" r="7" fill="#28c840"/>
+  <text x="700" y="98" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#64748b">llms-dot-txt — zsh</text>
 
-    <text x="30" y="326"><tspan fill="#fbbf24">$</tspan> npx llms-dot-txt validate public/llms.txt</text>
-    <text x="30" y="352"><tspan fill="#f85149">✖ Invalid llms.txt: 1 error</tspan></text>
-    <text x="30" y="376">  <tspan fill="#f85149">✖ line 1:</tspan> <tspan fill="#c9d1d9">The file must start with an H1 title, for example "# My Project".</tspan></text>
-    <text x="30" y="400">  <tspan fill="#d29922">⚠ line 5:</tspan> <tspan fill="#c9d1d9">Duplicate link to /guide (also on line 4).</tspan></text>
+  <g font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="17">
+    <text x="112" y="162" fill="#e2e8f0"><tspan fill="#60a5fa">❯</tspan> npx llms-dot-txt check <tspan fill="#a5b4fc">llmstxt.org</tspan></text>
+    <text x="112" y="190" fill="#94a3b8">https://llmstxt.org</text>
+    <text x="136" y="216" fill="#e2e8f0"><tspan fill="#4ade80">✔</tspan> llms.txt is valid: llms.txt, 1 section, 3 links</text>
+    <text x="136" y="242" fill="#64748b">– llms-full.txt not found</text>
 
-    <text x="30" y="446"><tspan fill="#fbbf24">$</tspan> npx llms-dot-txt generate ./docs --base-url https://example.com/docs --full -o public/llms.txt</text>
-    <text x="30" y="472" fill="#3fb950">✔ Wrote public/llms.txt</text>
-    <text x="30" y="496" fill="#3fb950">✔ Wrote public/llms-full.txt</text>
-    <text x="30" y="520" fill="#8b949e">  12 pages</text>
+    <text x="112" y="294" fill="#e2e8f0"><tspan fill="#60a5fa">❯</tspan> npx llms-dot-txt check <tspan fill="#a5b4fc">vercel.com</tspan></text>
+    <text x="112" y="322" fill="#94a3b8">https://vercel.com</text>
+    <text x="136" y="348" fill="#e2e8f0"><tspan fill="#4ade80">✔</tspan> llms.txt is valid: Vercel, 11 sections, 99 links</text>
+    <text x="136" y="374" fill="#e2e8f0"><tspan fill="#fbbf24">⚠ line 51</tspan>  Section "Build with AI" has 2 links with text between the link and ":".</text>
+
+    <text x="112" y="426" fill="#e2e8f0"><tspan fill="#60a5fa">❯</tspan> npx llms-dot-txt validate <tspan fill="#a5b4fc">public/llms.txt</tspan></text>
+    <text x="112" y="454" fill="#f87171">✖ Invalid llms.txt: 1 error</text>
+    <text x="136" y="480" fill="#e2e8f0"><tspan fill="#f87171">✖ line 1</tspan>   The file must start with an H1 title, for example "# My Project".</text>
+    <text x="136" y="506" fill="#e2e8f0"><tspan fill="#fbbf24">⚠ line 5</tspan>   Duplicate link to /guide (also on line 4).</text>
+
+    <text x="112" y="558" fill="#e2e8f0"><tspan fill="#60a5fa">❯</tspan> npx llms-dot-txt generate <tspan fill="#a5b4fc">./docs</tspan> --base-url <tspan fill="#a5b4fc">https://example.com/docs</tspan> --full -o <tspan fill="#a5b4fc">public/llms.txt</tspan></text>
+    <text x="112" y="586" fill="#4ade80">✔ Wrote public/llms.txt</text>
+    <text x="112" y="612" fill="#4ade80">✔ Wrote public/llms-full.txt</text>
+    <text x="136" y="638" fill="#64748b">12 pages</text>
+
+    <text x="112" y="690" fill="#e2e8f0"><tspan fill="#60a5fa">❯</tspan> <tspan fill="#e2e8f0">▍</tspan></text>
   </g>
 </svg>
