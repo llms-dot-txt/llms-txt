@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560">
+  <rect width="1200" height="560" rx="18" fill="#0d1117"/>
+  <rect width="1200" height="44" rx="18" fill="#161b22"/>
+  <rect y="26" width="1200" height="18" fill="#161b22"/>
+  <circle cx="28" cy="22" r="7" fill="#ff5f57"/>
+  <circle cx="52" cy="22" r="7" fill="#febc2e"/>
+  <circle cx="76" cy="22" r="7" fill="#28c840"/>
+  <text x="600" y="28" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#8b949e">llms-dot-txt</text>
+
+  <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" fill="#e6edf3" xml:space="preserve">
+    <text x="30" y="86"><tspan fill="#fbbf24">$</tspan> npx llms-dot-txt check llmstxt.org</text>
+    <text x="30" y="112" fill="#c9d1d9">https://llmstxt.org</text>
+    <text x="30" y="136">  <tspan fill="#3fb950">✔</tspan> llms.txt is valid: llms.txt, 1 section, 3 links</text>
+    <text x="30" y="160" fill="#8b949e">  – llms-full.txt not found</text>
+
+    <text x="30" y="206"><tspan fill="#fbbf24">$</tspan> npx llms-dot-txt check vercel.com</text>
+    <text x="30" y="232" fill="#c9d1d9">https://vercel.com</text>
+    <text x="30" y="256">  <tspan fill="#3fb950">✔</tspan> llms.txt is valid: Vercel, 11 sections, 99 links</text>
+    <text x="30" y="280">  <tspan fill="#d29922">⚠ line 51:</tspan> <tspan fill="#c9d1d9">Section "Build with AI" has 2 links with text between the link and ":".</tspan></text>
+
+    <text x="30" y="326"><tspan fill="#fbbf24">$</tspan> npx llms-dot-txt validate public/llms.txt</text>
+    <text x="30" y="352"><tspan fill="#f85149">✖ Invalid llms.txt: 1 error</tspan></text>
+    <text x="30" y="376">  <tspan fill="#f85149">✖ line 1:</tspan> <tspan fill="#c9d1d9">The file must start with an H1 title, for example "# My Project".</tspan></text>
+    <text x="30" y="400">  <tspan fill="#d29922">⚠ line 5:</tspan> <tspan fill="#c9d1d9">Duplicate link to /guide (also on line 4).</tspan></text>
+
+    <text x="30" y="446"><tspan fill="#fbbf24">$</tspan> npx llms-dot-txt generate ./docs --base-url https://example.com/docs --full -o public/llms.txt</text>
+    <text x="30" y="472" fill="#3fb950">✔ Wrote public/llms.txt</text>
+    <text x="30" y="496" fill="#3fb950">✔ Wrote public/llms-full.txt</text>
+    <text x="30" y="520" fill="#8b949e">  12 pages</text>
+  </g>
+</svg>

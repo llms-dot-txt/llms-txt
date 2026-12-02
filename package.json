@@ -1,0 +1,60 @@
+{
+  "name": "llms-dot-txt",
+  "version": "1.0.0",
+  "description": "Generate, validate and parse llms.txt files. Build llms.txt from a sitemap, a website or a docs folder, and check any site's llms.txt.",
+  "keywords": [
+    "llms.txt",
+    "llms-txt",
+    "llms-full.txt",
+    "llm",
+    "ai",
+    "ai-seo",
+    "geo",
+    "sitemap",
+    "documentation",
+    "markdown",
+    "validator",
+    "generator"
+  ],
+  "homepage": "https://github.com/llms-dot-txt/llms-txt#readme",
+  "bugs": "https://github.com/llms-dot-txt/llms-txt/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/llms-dot-txt/llms-txt.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "import": { "types": "./src/index.d.ts", "default": "./src/index.js" },
+      "require": { "types": "./src/index.d.cts", "default": "./cjs/index.cjs" }
+    },
+    "./node": {
+      "import": { "types": "./src/node.d.ts", "default": "./src/node.js" },
+      "require": { "types": "./src/node.d.cts", "default": "./cjs/node.cjs" }
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./cjs/index.cjs",
+  "module": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "llms-dot-txt": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "cjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build-cjs.mjs",
+    "build:check": "node scripts/build-cjs.mjs --check",
+    "test": "node --test test/core.test.js test/web.test.js test/node.test.js test/cli.test.js test/cjs.test.cjs",
+    "ci": "npm run build:check && npm test"
+  }
+}
