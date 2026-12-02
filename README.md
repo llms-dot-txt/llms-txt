@@ -193,7 +193,7 @@ llms-dot-txt is free and always will be. It's part of the [AI Bots DB](https://a
 | Project | Job |
 |---|---|
 | **[AI Bots DB](https://github.com/ai-bots-db/ai-bots-db)** | Decide **which** AI bots may visit: who runs each one, its official IP ranges, and how to block it |
-| **[user-agents.txt](https://github.com/user-agents-txt/user.agents.txt)** | Recognize **every** kind of bot in your traffic |
+| **[user-agents.txt](https://github.com/user-agents-txt/user-agents.txt)** | Recognize **every** kind of bot in your traffic |
 | **llms-dot-txt** | Tell the AI bots you allow **what to read** |
 
 ## License
